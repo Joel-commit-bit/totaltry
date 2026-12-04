@@ -1,0 +1,443 @@
+/* HERO */
+.hero {
+    position: relative;
+    background: #092D50;
+}
+
+.hero .carousel-item {
+    height: clamp(460px, 78vh, 700px);
+    position: relative;
+}
+
+.fuel-hero .carousel-item {
+    height: auto;
+}
+
+.fuel-content-row,
+.benefits {
+    padding: clamp(32px, 5vw, 56px);
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.hero-img-right {
+    object-position: center;
+}
+
+.hero-overlay-light {
+    background:
+        linear-gradient(90deg, rgba(9, 45, 80, 0.95) 0%, rgba(9, 45, 80, 0.85) 30%, rgba(9, 45, 80, 0) 52%),
+        linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0) 35%);
+}
+
+/* dark-to-clear gradient so the words stay readable on any picture */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(9, 45, 80, 0.92) 0%, rgba(9, 45, 80, 0.72) 38%, rgba(9, 45, 80, 0.15) 70%, rgba(9, 45, 80, 0) 100%),
+        linear-gradient(0deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 40%);
+}
+
+/* words sit ON TOP of the picture */
+.hero-caption {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 clamp(24px, 8vw, 130px);
+    max-width: 780px;
+    color: #fff;
+    text-align: left;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    background: #E72D36;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin-bottom: 18px;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5.2vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.08;
+    margin: 0 0 16px;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+.hero-title span {
+    display: block;
+    color: #FFB3B7;
+}
+
+.hero-text {
+    font-size: clamp(1rem, 1.6vw, 1.25rem);
+    max-width: 560px;
+    margin-bottom: 26px;
+    color: #eaf1f8;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* new words animate in each time a slide becomes active */
+.hero .carousel-item.active .hero-eyebrow,
+.hero .carousel-item.active .hero-title,
+.hero .carousel-item.active .hero-text,
+.hero .carousel-item.active .hero-actions {
+    animation: heroIn 0.8s ease both;
+}
+
+.hero .carousel-item.active .hero-title {
+    animation-delay: 0.15s;
+}
+
+.hero .carousel-item.active .hero-text {
+    animation-delay: 0.3s;
+}
+
+.hero .carousel-item.active .hero-actions {
+    animation-delay: 0.45s;
+}
+
+@keyframes heroIn {
+    from {
+        opacity: 0;
+        transform: translateY(26px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.hero .carousel-indicators {
+    z-index: 3;
+    margin-bottom: 18px;
+}
+
+.hero .carousel-indicators [data-bs-target] {
+    width: 34px;
+    height: 4px;
+    border: 0;
+    border-radius: 2px;
+}
+
+.hero .carousel-control-prev,
+.hero .carousel-control-next {
+    z-index: 3;
+    width: 7%;
+}
+
+/* 3 columns*/
+.highlights {
+    padding-top: 56px;
+    padding-bottom: 20px;
+}
+
+.highlights-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 26px;
+}
+
+.section-eyebrow {
+    color: #E72D36;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.section-title {
+    color: #092D50;
+    font-weight: 800;
+    margin: 4px 0 6px;
+}
+
+.section-sub {
+    color: #55657a;
+    max-width: 620px;
+    margin: 0;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(9, 45, 80, 0.12);
+    height: 100%;
+}
+
+.feature-media {
+    position: relative;
+}
+
+.feature-media img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.feature-tag {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    background: #E72D36;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+.feature-body {
+    padding: 20px 22px 24px;
+    border-bottom: 4px solid #E72D36;
+}
+
+.feature-body h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #092D50;
+    margin-bottom: 8px;
+}
+
+.feature-body p {
+    color: #55657a;
+    min-height: 72px;
+    margin-bottom: 14px;
+}
+
+.feature-link {
+    color: #E72D36;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.feature-link .arr {
+    vertical-align: -2px;
+    transition: transform 0.25s;
+    display: inline-block;
+}
+
+.feature-link:hover .arr {
+    transform: translateX(5px);
+}
+
+@media (max-width: 767px) {
+    .highlights-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(0deg, rgba(9, 45, 80, 0.92) 0%, rgba(9, 45, 80, 0.6) 55%, rgba(9, 45, 80, 0.3) 100%);
+    }
+
+    .hero-caption {
+        justify-content: flex-end;
+        padding-bottom: 60px;
+    }
+}
+
+/*   NEWS CARDS */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+
+/* Main footer */
+.site-footer {
+    background-color: #f8f8f8;
+    color: #092D50;
+}
+
+/* Column headings */
+.site-footer h5 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.site-footer h5 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-footer h5 a:hover {
+    color: #E72D36;
+}
+
+/* Remove list bullets and spacing */
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Footer links */
+.site-footer ul li {
+    margin-bottom: 10px;
+}
+
+.site-footer ul li a {
+    color: #092D50;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.site-footer ul li a:hover {
+    color: #E72D36;
+}
+
+/* Copyright */
+.copyright {
+    background-color: #092D50;
+    color: white;
+}
+
+/* Navbar background, spacing and shadow */
+.custom-navbar {
+    background-color: #FFFFFF;
+    padding: 12px 25px;
+    border-top: 4px solid #E72D36;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Controls the size of the company logo */
+.brand-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+/* Styles the company name */
+.brand-name {
+    color: #E72D36;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* General navigation link styling */
+.custom-navbar .nav-link {
+    color: #092D50;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 7px;
+    padding: 12px 5px !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Changes the link colour when hovered */
+.custom-navbar .nav-link:hover {
+    color: #E72D36;
+}
+
+/* Keeps the currently active page link red */
+.custom-navbar .nav-link.active {
+    color: #E72D36;
+    font-weight: bold;
+}
+
+/* Dropdown menu appearance */
+.custom-navbar .dropdown-menu {
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Dropdown links */
+.custom-navbar .dropdown-item {
+    color: #092D50;
+    padding: 10px 15px;
+}
+
+/* Dropdown hover effect */
+.custom-navbar .dropdown-item:hover {
+    background-color: #FCEBEC;
+    color: #E72D36;
+}
+
+/* Spacing between social media icons */
+.custom-navbar .social-icons a {
+    margin-left: 15px;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+
+.custom-navbar .bi-facebook {
+    color: #1877F2;
+}
+
+.custom-navbar .bi-instagram {
+    color: #E1306C;
+}
+
+.custom-navbar .bi-twitter {
+    color: #168D68;
+}
+
+@media (max-width: 991px) {
+
+    /* Adjust navbar padding on smaller screens */
+    .custom-navbar {
+        padding: 10px 15px;
+    }
+
+    /* Give mobile navigation links more spacing */
+    .custom-navbar .nav-link {
+        padding: 10px 5px !important;
+    }
+
+    /* Align social icons to the left on mobile */
+    .custom-navbar .social-icons {
+        margin-top: 15px;
+    }
+
+}

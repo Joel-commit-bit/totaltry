@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container-fluid">
+        <!-- Company logo and brand name -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <!-- TotalEnergies logo -->
+          <img
+            src="images/logo.png"
+            alt="TotalEnergies Logo"
+            class="brand-logo"
+          />
+
+          <span class="brand-name">Total Energies Malawi</span>
+        </a>
+
+        <!-- Mobile navigation toggle button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Home </a>
+            </li>
+
+            <!-- Service Station dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                My Service Station
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#">My Service Station</a>
+                </li>
+                <li><a class="dropdown-item" href="#">Find my station</a></li>
+                <li><a class="dropdown-item" href="#">Retail Network</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Shop and food services</a>
+                </li>
+                <li><a class="dropdown-item" href="#">Car wash</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Hello Solar Energy!</a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Products dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                My Products
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Our Fuels</a></li>
+                <li><a class="dropdown-item" href="#">Lubricants</a></li>
+                <li><a class="dropdown-item" href="#">Solar solutions</a></li>
+              </ul>
+            </li>
+
+            <!-- Mobility Card dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                TotalEnergies Mobility Card
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#">Check out the TEMC+</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="card.html"
+                    >TotalEnergies card benefits</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#">TotalEnergies card FAQ</a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Investors link -->
+            <li class="nav-item">
+              <a class="nav-link" href="investors.html"> Investors </a>
+            </li>
+
+            <!-- News link -->
+            <li class="nav-item">
+              <a class="nav-link" href="news.html"> News </a>
+            </li>
+          </ul>
+
+          <!-- Social media icons -->
+          <div class="social-icons d-flex align-items-center ms-lg-4">
+            <a href="#" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Twitter">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="hero fuel-hero mb-5"
+      aria-label="TotalEnergies Malawi highlights"
+    >
+      <div
+        id="heroCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+        data-bs-interval="6000"
+        data-bs-pause="hover"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="images/fuel.webp"
+              class="d-block w-100"
+              alt="TotalEnergies Fuels"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="row fuel-content-row mb-5">
+      <h1>Petrol: Unleaded</h1>
+      <div class="col-4">
+        <img
+          src="images/fuel.webp"
+          alt="Petrol"
+          class="img-fluid rounded"
+          style="border-radius: 20px"
+        />
+      </div>
+
+      <div class="col-8">
+        <p>
+          Also known as gasoil, regular fuel is a volatile mixture of liquid
+          hydrocarbons, generally containing small amounts of additives,
+          suitable for use in spark ignition internal combustion of engines. It
+          can be used in the construction industry for small scale projects.
+        </p>
+        <p>
+          It is sold as blend which is a mixture of 20% ethanol and pure regular
+          fuel.
+        </p>
+
+        <h1>Unleaded Premium Petrol</h1>
+        <p>
+          Knowing its responsibility for a better environment of today and
+          tomorrow, TotalEnergies supplies unleaded premium petrol to the
+          Malawian market.
+        </p>
+      </div>
+    </div>
+
+    <div class="row fuel-content-row mb-5">
+      <h1>Diesel fuel</h1>
+      <div class="col-8">
+        <p>
+          TotalEnergies Malawi Limited, supplies diesel to both industrial
+          customers and the general public. Diesel is available in all the four
+          regions of Malawi through our vast network of service stations and
+          consumer sites. Generally classified as a high sulphur product
+          suitable for many light & heavy duty engines that require such a fuel.
+        </p>
+      </div>
+      <div class="col-4">
+        <img
+          src="images/fuel-filling-jpg.webp"
+          alt="Premium Petrol"
+          class="img-fluid rounded"
+          style="border-radius: 20px"
+        />
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container-fluid px-5 py-4">
+        <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4">
+          <!-- Column 1 -->
+          <div class="col">
+            <h5>ABOUT US</h5>
+            <ul>
+              <li><a href="about.html">Who We Are</a></li>
+              <li><a href="#">Our History</a></li>
+              <li><a href="#">Our Values</a></li>
+              <li><a href="#">Our Commitment</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="col">
+            <h5>My PRODUCTS</h5>
+            <ul>
+              <li><a href="#">Fuels</a></li>
+              <li><a href="#">Lubricants</a></li>
+              <li><a href="#">Solar Solutions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="col">
+            <h5>My SERVICE Station</h5>
+            <ul>
+              <li><a href="#">find my Stations</a></li>
+              <li><a href="#">Retail Network</a></li>
+              <li><a href="#">Shop and food services </a></li>
+              <li><a href="#">Car wash </a></li>
+              <li><a href="#">Hello Solar Energy!</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4 -->
+          <div class="col">
+            <h5>My TotalEnergies Card</h5>
+            <ul>
+              <li><a href="news.html">Check out the TEMC+ </a></li>
+              <li><a href="#">TotalEnergies card benefits </a></li>
+              <li><a href="#">TotalEnergies card FAQ </a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5 -->
+          <div class="col">
+            <h5><a href="contact.html">Corporate Solutions</a></h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="copyright text-center p-3">
+        © 2026 Mswati Sawathi work. All Rights Reserved.
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

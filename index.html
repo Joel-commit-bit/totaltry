@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Total energies Malawi</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+
+<!--Navbar-->
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+
+    <div class="container-fluid">
+
+        <!-- Company logo and brand name -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+
+            <!-- TotalEnergies logo -->
+            <img src="images/logo.png"
+                 alt="TotalEnergies Logo"
+                 class="brand-logo">
+
+            <span class="brand-name">Total Energies Malawi</span>
+
+        </a>
+
+        <!-- Mobile navigation toggle button -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Navigation links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <!-- Home link: active because this is the homepage -->
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <!-- Service Station dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        My Service Station
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Find my station</a></li>
+                        <li><a class="dropdown-item" href="#">Retail Network</a></li>
+                        <li><a class="dropdown-item" href="#">Shop and food services</a></li>
+                        <li><a class="dropdown-item" href="#">Car wash</a></li>
+                        <li><a class="dropdown-item" href="#">Hello Solar Energy!</a></li>
+                    </ul>
+                </li>
+
+                <!-- Products dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        My Products
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="fuels.html">Our Fuels</a></li>
+                        <li><a class="dropdown-item" href="lubricants.html">Lubricants</a></li>
+                        <li><a class="dropdown-item" href="solar.html">Solar solutions</a></li>
+                    </ul>
+                </li>
+
+                <!-- Mobility Card dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        TotalEnergies Mobility Card
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Check out the TEMC+</a></li>
+                        <li><a class="dropdown-item" href="card.html">TotalEnergies card benefits</a></li>
+                        <li><a class="dropdown-item" href="#">TotalEnergies card FAQ</a></li>
+                    </ul>
+                </li>
+
+                <!-- Investors link -->
+                <li class="nav-item">
+                    <a class="nav-link" href="investors.html">
+                        Investors
+                    </a>
+                </li>
+
+                <!-- News link -->
+                <li class="nav-item">
+                    <a class="nav-link" href="news.html">
+                        News
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Social media icons -->
+            <div class="social-icons d-flex align-items-center ms-lg-4">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!--Navbar-->
+
+
+    <!--hero slide-->
+    <section class="hero" aria-label="TotalEnergies Malawi highlights">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000" data-bs-pause="hover">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <!-- Slide 1 fuel supply -->
+          <div class="carousel-item active">
+            <img src="images/slider1.jpg" class="hero-img" alt="TotalEnergies fuel tankers on the road">
+            <div class="hero-overlay"></div>
+            <div class="hero-caption">
+              <span class="hero-eyebrow">TotalEnergies Malawi</span>
+              <h2 class="hero-title">Energy That <span>Keeps Malawi Moving</span></h2>
+              <p class="hero-text">From our depots to your tank, we deliver reliable fuel to homes, farms and businesses across the country.</p>
+               
+            </div>
+          </div>
+
+          <!-- Slide 2 lubricants -->
+          <div class="carousel-item">
+            <img src="images/slider2.jpg" class="hero-img hero-img-right" alt="TotalEnergies Quartz engine oils">
+            <div class="hero-overlay hero-overlay-light"></div>
+            <div class="hero-caption">
+              <span class="hero-eyebrow">Quartz Lubricants</span>
+              <h2 class="hero-title">Protect Your Engine. <span>Go The Distance.</span></h2>
+              <p class="hero-text">Quartz engine oils are made to cut friction, save fuel and keep your engine running stronger for longer.</p>
+               
+            </div>
+          </div>
+
+          <!-- Slide 3 service stations -->
+          <div class="carousel-item">
+            <img src="images/slider3.jpg" class="hero-img" alt="A TotalEnergies service station">
+            <div class="hero-overlay"></div>
+            <div class="hero-caption">
+              <span class="hero-eyebrow">My Service Station</span>
+              <h2 class="hero-title">Fill Up. Refresh. <span>Move On With Confidence.</span></h2>
+              <p class="hero-text">Quality fuel, fresh food, a car wash and friendly service, all in one stop near you.</p>
+              
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <div class="highlights-head">
+        <div>
+          <span class="section-eyebrow">What's new</span>
+          <h2 class="section-title">Hot News &amp; Highlights</h2>
+          <p class="section-sub">Discover our fuels, lubricants and service stations, and everything TotalEnergies Malawi offers to keep you moving.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div id="colCarouselOne" class="carousel slide col-carousel" data-bs-ride="false" data-bs-touch="false">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider1.jpg" alt="Reliable Fuel, Delivered" loading="lazy"><span class="feature-tag">Fuels &amp; Supply</span></div>
+                  <div class="feature-body">
+                    <h3>Reliable Fuel, Delivered</h3>
+                    <p>Our tanker fleet and depots keep fuel flowing to stations, farms and businesses across Malawi.</p>
+                    <a href="#" class="feature-link">Our fuels <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/oil-card.jpg" alt="Quartz Engine Oils" loading="lazy"><span class="feature-tag">Lubricants</span></div>
+                  <div class="feature-body">
+                    <h3>Quartz Engine Oils</h3>
+                    <p>Advanced lubricants that protect your engine, reduce friction and help you save on fuel.</p>
+                    <a href="#" class="feature-link">Explore Quartz <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider3.jpg" alt="More Than Just Fuel" loading="lazy"><span class="feature-tag">Service Stations</span></div>
+                  <div class="feature-body">
+                    <h3>More Than Just Fuel</h3>
+                    <p>Quality fuel, shop and food services and a car wash, all at your nearest TotalEnergies station.</p>
+                    <a href="#" class="feature-link">Find my station <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div id="colCarouselTwo" class="carousel slide col-carousel" data-bs-ride="false" data-bs-touch="false">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/oil-card.jpg" alt="Quartz Engine Oils" loading="lazy"><span class="feature-tag">Lubricants</span></div>
+                  <div class="feature-body">
+                    <h3>Quartz Engine Oils</h3>
+                    <p>Advanced lubricants that protect your engine, reduce friction and help you save on fuel.</p>
+                    <a href="#" class="feature-link">Explore Quartz <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider3.jpg" alt="More Than Just Fuel" loading="lazy"><span class="feature-tag">Service Stations</span></div>
+                  <div class="feature-body">
+                    <h3>More Than Just Fuel</h3>
+                    <p>Quality fuel, shop and food services and a car wash, all at your nearest TotalEnergies station.</p>
+                    <a href="#" class="feature-link">Find my station <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider1.jpg" alt="Reliable Fuel, Delivered" loading="lazy"><span class="feature-tag">Fuels &amp; Supply</span></div>
+                  <div class="feature-body">
+                    <h3>Reliable Fuel, Delivered</h3>
+                    <p>Our tanker fleet and depots keep fuel flowing to stations, farms and businesses across Malawi.</p>
+                    <a href="#" class="feature-link">Our fuels <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div id="colCarouselThree" class="carousel slide col-carousel" data-bs-ride="false" data-bs-touch="false">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider3.jpg" alt="More Than Just Fuel" loading="lazy"><span class="feature-tag">Service Stations</span></div>
+                  <div class="feature-body">
+                    <h3>More Than Just Fuel</h3>
+                    <p>Quality fuel, shop and food services and a car wash, all at your nearest TotalEnergies station.</p>
+                    <a href="#" class="feature-link">Find my station <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/slider1.jpg" alt="Reliable Fuel, Delivered" loading="lazy"><span class="feature-tag">Fuels &amp; Supply</span></div>
+                  <div class="feature-body">
+                    <h3>Reliable Fuel, Delivered</h3>
+                    <p>Our tanker fleet and depots keep fuel flowing to stations, farms and businesses across Malawi.</p>
+                    <a href="#" class="feature-link">Our fuels <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="feature-card">
+                  <div class="feature-media"><img src="images/oil-card.jpg" alt="Quartz Engine Oils" loading="lazy"><span class="feature-tag">Lubricants</span></div>
+                  <div class="feature-body">
+                    <h3>Quartz Engine Oils</h3>
+                    <p>Advanced lubricants that protect your engine, reduce friction and help you save on fuel.</p>
+                    <a href="#" class="feature-link">Explore Quartz <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arr"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Columns-->
+<div class="container mt-5 news-section">
+    <div class="row">
+
+        <!-- First news column -->
+        <div class="col-md-6 mb-4">
+
+            <a href="news.html" class="text-decoration-none text-dark">
+
+                <div class="card h-100">
+                    <img src="images/news1.jpg"
+                         class="card-img-top"
+                         alt="News image">
+
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Latest News and Updates
+                        </h5>
+
+                        <p class="card-text">
+                            Read the latest news and updates
+                            from our organization.
+                        </p>
+
+                        <span class="text-primary">Read More →</span>
+                    </div>
+                </div>
+
+            </a>
+
+        </div>
+
+
+        <!-- Second news column -->
+        <div class="col-md-6 mb-4">
+
+            <a href="news.html" class="text-decoration-none text-dark">
+
+                <div class="card h-100">
+
+                    <img src="images/news2.jpg"
+                         class="card-img-top"
+                         alt="News image">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Company Announcements</h5>
+                        <p class="card-text">
+                            Discover our latest announcements
+                            and important information.
+                        </p>
+                        <span class="text-primary">Read More →</span>
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+ <footer class="site-footer">
+
+    <div class="container-fluid px-5 py-4">
+
+        <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4">
+
+            <!-- Column 1 -->
+            <div class="col">
+                <h5>ABOUT US</h5>
+                <ul>
+                    <li><a href="about.html">Who We Are</a></li>
+                    <li><a href="#">Our History</a></li>
+                    <li><a href="#">Our Values</a></li>
+                    <li><a href="#">Our Commitment</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col">
+                <h5>My PRODUCTS</h5>
+                <ul>
+                    <li><a href="#">Fuels</a></li>
+                    <li><a href="#">Lubricants</a></li>
+                    <li><a href="#">Solar Solutions</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col">
+                <h5>My SERVICE Station</h5>
+                <ul>
+                    <li><a href="#">find my Stations</a></li>
+                    <li><a href="#">Retail Network</a></li>
+                    <li><a href="#">Shop and food services </a></li>
+                    <li><a href="#">Car wash </a></li>
+                    <li><a href="#">Hello Solar Energy!</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="col">
+                <h5>My TotalEnergies Card</h5>
+                <ul>
+                    <li><a href="news.html">Check out the TEMC+ </a></li>
+                    <li><a href="#">TotalEnergies card benefits </a></li>
+                    <li><a href="#">TotalEnergies card FAQ </a></li>
+                </ul>
+            </div>
+
+            <!-- Column 5 -->
+            <div class="col">
+                <h5><a href="contact.html">Corporate Solutions</a></h5>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright text-center p-3">
+        © 2026 Mswati Sawathi work. All Rights Reserved.
+    </div>
+
+</footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      (function () {
+        var ids = ['colCarouselOne', 'colCarouselTwo', 'colCarouselThree'];
+        var cars = ids.map(function (id) {
+          return bootstrap.Carousel.getOrCreateInstance(document.getElementById(id), { interval: false, ride: false, touch: false, wrap: true });
+        });
+        var timer;
+        function auto() { clearInterval(timer); timer = setInterval(function () { cars.forEach(function (c) { c.next(); }); }, 3000); }
+        var sec = document.querySelector('.highlights');
+        sec.addEventListener('mouseenter', function () { clearInterval(timer); });
+        sec.addEventListener('mouseleave', auto);
+        auto();
+      })();
+    </script>
+  </body>
+  </html>
