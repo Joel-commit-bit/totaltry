@@ -1,0 +1,1 @@
+This is school assignment, we were supposed to choose an existing organization create a website(front end part) for the organization we choose so I pick Total Energies Malawi. I have no connection with total. Any comments on how I can improve this design are welcome. 
